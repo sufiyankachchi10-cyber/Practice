@@ -1,23 +1,25 @@
-package polymorphism;
+package Practice1;
 
 public class Student {
-
-	    int id;
-	    String name;
-	    Student() {
-	        id = 0;
-	        name = "Unknown";
-	    }
-	    Student(int id) {
-	        this.id = id;
-	        name = "Unknown";
-	    }
-	    Student(int id, String name) {
-	        this.id = id;
-	        this.name = name;
-	    }
-
-	    void display() {
-	        System.out.println("ID: " + id + ", Name: " + name);
-	    }
+	private String name;
+	private int marks;
+	
+	public void setName(String name) {
+		this.name = name;
 	}
+	
+	public String getName() {
+		return name;
+	}
+	
+	public void setMarks(int marks) {
+		if (marks >= 0 && marks <= 100) {
+		this.marks = marks;
+	} else {
+		System.out.println("Error: Invalid marks");
+	}
+}
+      public int getMarks() {
+    	return marks;  
+      }
+}
