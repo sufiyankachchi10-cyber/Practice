@@ -1,22 +1,8 @@
-package encapsulation;
+package Inheritance;
 
-public class Mobile {
-	    private String brand;
-	    private int price;
+public class Mobile extends Device{
+	void call() {
+		System.out.println("Mobile can make calls");
+	}
 
-	    public void setBrand(String brand) {
-	        this.brand = brand;
-	    }
-
-	    public String getBrand() {
-	        return brand;
-	    }
-
-	    public void setPrice(int price) {
-	        this.price = price;
-	    }
-
-	    public int getPrice() {
-	        return price;
-	    }
 }

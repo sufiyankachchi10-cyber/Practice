@@ -1,16 +1,7 @@
-package Practice1;
+package Inheritance;
 
 public class Vehicle {
-
-	    void start() {
-	        System.out.println("Vehicle starts");
-	    }
+	public void start(){
+		System.out.println("Car is starting...");
 	}
-
-	class Car extends Vehicle {
-
-	  
-	    void showSpeed() {
-	        System.out.println("Car speed is 100 km/h");
-	    }
-	}
+}

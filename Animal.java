@@ -1,19 +1,7 @@
-package polymorphism;
+package Inheritance;
 
 public class Animal {
-	    void sound() {
-	        System.out.println("Animal makes a sound");
-	    }
+	public void eat() {
+		System.out.println("Animal is eating.");
 	}
-	class Dog extends Animal {
-	    @Override
-	    void sound() {
-	        System.out.println("Dog barks");
-	    }
-	}
-	class Cat extends Animal {
-	    @Override
-	    void sound() {
-	        System.out.println("Cat meows");
-	    }
-	}
+}

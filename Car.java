@@ -1,22 +1,7 @@
-package encapsulation;
+package Inheritance;
 
-public class Car {
-	    private String model;
-	    private String color;
-
-	    public void setModel(String model) {
-	        this.model = model;
-	    }
-
-	    public String getModel() {
-	        return model;
-	    }
-
-	    public void setColor(String color) {
-	        this.color = color;
-	    }
-
-	    public String getColor() {
-	        return color;
+public class Car extends Vehicle {
+	public void drive() {
+		System.out.println("Car is driving.....");		
 	}
 }

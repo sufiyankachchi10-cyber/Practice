@@ -1,22 +1,8 @@
-package encapsulation;
+package Inheritance;
 
-public class Laptop {
-	private String company;
-    private int ram;
+public class Laptop extends Device {
+	void work() {
+		System.out.println("Laptop is used for work");
+	}
 
-    public void setCompany(String company) {
-        this.company = company;
-    }
-
-    public String getCompany() {
-        return company;
-    }
-
-    public void setRam(int ram) {
-        this.ram = ram;
-    }
-
-    public int getRam() {
-        return ram;
-    }
 }
