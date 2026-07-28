@@ -1,8 +1,8 @@
-package Inheritance;
+package polymorphism1;
 
-public class Mobile extends Device{
-	void call() {
-		System.out.println("Mobile can make calls");
+public class Mobile {
+	void features() {
+		System.out.println("Mobile has basic feature");
 	}
 
 }

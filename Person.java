@@ -1,7 +1,8 @@
-package Inheritance;
+package polymorphism1;
 
 public class Person {
-	String name = "Suraj";
-	int age = 23;
+	void profession() {
+		System.out.println("Person has a profession");
+	}
 
 }

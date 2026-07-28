@@ -1,8 +1,8 @@
-package Inheritance;
+package polymorphism1;
 
 public class College {
-	void CollegeInfo() {
-		System.out.println("This is ABC College");
+	void course() {
+		System.out.println("College offers varius courses");
 	}
 
 }

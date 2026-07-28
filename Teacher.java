@@ -1,13 +1,8 @@
-package Inheritance;
+package polymorphism1;
 
-public class Teacher extends Person {
-	String subject = "Java";
-	
-	void display() {
-		System.out.println("Teacher Details:");
-		System.out.println("Name   : " + name);
-		System.out.println("Age    : " + age);
-		System.out.println("Sabject  : " + subject);
+public class  Teacher extends Person {
+	void profession() {
+		System.out.println("Teacher teacher student");
 	}
 
 }

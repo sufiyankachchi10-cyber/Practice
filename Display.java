@@ -1,15 +1,13 @@
-package polymorphism;
+package polymorphism1;
 
 public class Display {
-	void display() {
-        System.out.println("Integer Value: 100");
-    }
-}
-
-class DisplayString extends Display {
-    @Override
-    void display() {
-        System.out.println("String Value: Hello Java");
-    }
-}
 	
+	void show(int a) {
+		System.out.println("Integer: " + a);
+	}
+	
+	void show(double a) {
+		System.out.println("Double: " + a);
+	}
+
+}
