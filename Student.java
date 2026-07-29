@@ -1,12 +1,8 @@
-package polymorphism1;
+package Dynamicdispach;
 
-public class Student {
-	Student() {
-	 System.out.println("Default Constructor");	
-	}
-	
-	Student(String name){
-		System.out.println("Name: " + name);
+public class Student extends Person {
+	void introduce() {
+		System.out.println("I am a Student");
 	}
 
 }

@@ -1,8 +1,8 @@
-package polymorphism1;
+package Dynamicdispach;
 
 public class Person {
-	void profession() {
-		System.out.println("Person has a profession");
+	void introduce() {
+		System.out.println("I am person");
 	}
 
 }

@@ -1,8 +1,8 @@
-package polymorphism1;
+package Dynamicdispach;
 
 public class Bank {
-	void interestRate() {
-		System.out.println("General Interest Rate");
-	
+	void interest() {
+		System.out.println("General Interest");
 	}
+
 }

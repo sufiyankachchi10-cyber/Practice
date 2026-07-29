@@ -1,13 +1,8 @@
-package Inheritance;
+package Dynamicdispach;
 
-public class Circle extends Shape {
-	public Circle() {
-			
-		super("Circle");
+public class Circle extends Shape{
+	void draw() {
+		System.out.println("Drawing Circl");
 	}
 
-	@Override	
-	 public void display() {
-	System.out.println("This is a " + type);
-	}
 }

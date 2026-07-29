@@ -1,9 +1,8 @@
-package Inheritance;
+package Dynamicdispach;
 
-public class Animal1 extends LivingThing{
-	
-	void move() {
-		System.out.println("Animal1 method: I can move around independently......");
+public class Animal1 {
+	void eat() {
+		System.out.println("Animal eats");
 	}
 
 }

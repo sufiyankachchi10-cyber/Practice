@@ -1,8 +1,8 @@
-package polymorphism1;
+package Dynamicdispach;
 
 public class Payment {
 	void pay() {
-		System.out.println("Procesing payment");
+		System.out.println("Processing payment");
 	}
 
 }

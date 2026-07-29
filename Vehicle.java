@@ -1,7 +1,8 @@
-package Inheritance;
+package Dynamicdispach;
 
 public class Vehicle {
-	public void start(){
-		System.out.println("Car is starting...");
+	void start() {
+		System.out.println("Vehicle starts");
 	}
+
 }

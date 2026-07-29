@@ -1,8 +1,8 @@
-package polymorphism1;
+package Dynamicdispach;
 
 public class SBI extends Bank {
-	void interestRate() {
-		System.out.println("SBI Interest Rate: 7%");
+	void interest() {
+		System.out.println("SBI Interest: 7%");
 	}
 
 }

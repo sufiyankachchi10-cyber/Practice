@@ -1,8 +1,8 @@
-package polymorphism1;
+package Dynamicdispach;
 
-public class CreditCard extends Payment {
+public class CreditCard  extends Payment {
 	void pay() {
-		System.out.println("Payment by Credit Card");
+		System.out.println("payment through Credit Card");
 	}
 
 }

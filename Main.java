@@ -1,43 +1,31 @@
-package polymorphism1;
+package Dynamicdispach;
 
 public class Main {
-	
 	public static void main(String[] args) {
-//        Calculator obj = new Calculator();
-//
-//        System.out.println(obj.add(10, 20));
-//        System.out.println(obj.add(10, 20, 30));
-//        System.out.println(obj.add(10.5, 20.5));
-		
-//		  Display obj = new Display();
-//		  obj.show(10);
-//		  obj.show(20.5);
-//		Example obj = new Example();
-//		obj.print(200, "Java");
-//		obj.print("Programming", 300);
-//		Area obj = new Area();
-//		obj.calculate(5);
-//		obj.calculate(2.5f);
-//		Message obj = new Message();
-//		obj.display("Sofiyaan");
-//		obj.display(23);
-	//	new Student("Alice");
-//		Data obj = new Data();
-//		obj.print(20);
-//		obj.print(new int[] {1, 2, 3, 4, 5});
+//		Animal a = new Dog();
+//		a.sound();
+//		Animal1 a = new Cat();
+//		a.eat();
+//		Shape s;
+//		s = new Circle();
+//		s.draw();
+//		
+//		s = new Rectangle();
+//		s.draw();
+//		Employee e = new Manager();
+//		e.salary();
+//		Vehicle v = new Car();
+//		v.start();
 //		Bank b = new SBI();
-//		b.interestRate();
+//		b.interest();
+//		Person p = new Student();
+//		p.introduce();
 //		Bird b = new Eagle();
 //		b.fly();
-//		Person p = new Teacher();
-//		p.profession();
 //		Payment p = new CreditCard();
 //		p.pay();
-//		Appliance a = new WashingMachine();
-//		a.operate();
-//		College c = new EngineeringCollege();
-//		c.course();
-		Mobile m = new SmartPhone();
-		m.features();
-    }
+		Fruit f = new Mango();
+		f.taste();
+	}
+
 }

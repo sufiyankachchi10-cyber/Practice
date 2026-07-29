@@ -1,8 +1,9 @@
-package Inheritance;
+package Dynamicdispach;
 
 public class Dog extends Animal {
-	public void bark(){
-		System.out.println("Dog is barking.");
+	@Override
+	void sound() {
+		System.out.println("Dog barks");
 	}
 
 }

@@ -1,7 +1,8 @@
-package Inheritance;
+package Dynamicdispach;
 
 public class Animal {
-	public void eat() {
-		System.out.println("Animal is eating.");
+	void sound() {
+		System.out.println("Animal makes a sound");
 	}
+
 }

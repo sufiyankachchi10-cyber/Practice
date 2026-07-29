@@ -1,4 +1,4 @@
-package polymorphism1;
+package Dynamicdispach;
 
 public class Bird {
 	void fly() {
