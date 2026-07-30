@@ -1,8 +1,9 @@
-package Dynamicdispach;
+package Static;
 
-public class Circle extends Shape{
-	void draw() {
-		System.out.println("Drawing Circl");
+public class Circle {
+	static final double PI = 3.14159;
+	public static void main(String[] args) {
+		System.out.println(PI);
 	}
 
 }
